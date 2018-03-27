@@ -14,10 +14,10 @@ More information on world creation can be found [here](https://github.com/Intell
 
 In the instance above, a world called 'houses' is generated. If you wish to call this something different, change the houses name within the 'config.yml' file too.<br />
 The argument s=26 specifies the plot length, as the schematics are 26x26, this is what we want - If you use custom schematics, this may be different. the other two arguments specifiy road length and that the blocks under the house should be dirt. Both of these can be changed.<br /><br />
-If you wish to have custom roads around the houses, this needs to be done by following [this](https://github.com/IntellectualSites/PlotSquared/wiki/Installation#adding-road-schematics) tutorial<br /><br />
+If you wish to have custom roads around the houses, this needs to be done by following [this](https://github.com/IntellectualSites/PlotSquared/wiki/Installation#adding-road-schematics) tutorial.<br /><br />
 
 # Further Configuration
-The plugin has a lot of configurability, the `config.yml` located within the `plugins/houses `folder is well documented and should be fairly simple to understand. Within the config it contains options such as house prices, expirey dates and much more. Contact me on Spigot (My name is Jet315) if there are any issues with this<br /><br />
+The plugin has a lot of configurability, the `config.yml` located within the `plugins/houses `folder is well documented and should be fairly simple to understand. Within the config it contains options such as house prices, expirey dates and much more. Contact me on Spigot (My name is Jet315) if there are any issues with this.<br /><br />
 The plugin will also generate a locale folder (located within `plugins/houses/locale`) in which it will generate a `en-US.yml ` file. Almost all messages are configurable - The GUI messages cannot be changed in the current build, although is an upcoming feature!
 
 
