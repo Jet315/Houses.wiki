@@ -11,7 +11,7 @@
 * [/house trust](https://github.com/Jet315/Houses/wiki/Commands---Permissions#trust)
 * [/house untrust](https://github.com/Jet315/Houses/wiki/Commands---Permissions#untrust)
 * [/house upgrade](https://github.com/Jet315/Houses/wiki/Commands---Permissions#upgrade)<br /><br />
-To give players access to all the default commands, they need the permission 'house.player.*'
+To give players access to all the default commands, they need the permission 'house.player.*' and `plots.auto`
 
 ***
 # Admin Commands:
@@ -39,7 +39,7 @@ To give players access to all the default commands, they need the permission 'ho
 ### Purchase<br />
 **Description:** <br /> `Purchases a player a house`<br /> <br /> 
 **Usage:** <br /> `/house purchase`<br /> <br /> 
-**Permission:** <br /> `house.player.purchase`<br /> <br /> 
+**Permission:** <br /> `house.player.purchase` and `plots.auto` <br /> <br /> 
 ***
 ### Rent<br />
 **Description:** <br /> `Opens the Rent GUI`<br /> <br /> 
