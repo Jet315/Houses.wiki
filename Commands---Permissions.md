@@ -11,7 +11,7 @@
 * [/house trust](https://github.com/Jet315/Houses/wiki/Commands---Permissions#trust)
 * [/house untrust](https://github.com/Jet315/Houses/wiki/Commands---Permissions#untrust)
 * [/house upgrade](https://github.com/Jet315/Houses/wiki/Commands---Permissions#upgrade)<br /><br />
-To give players access to all these commands, they need the permission 'house.player.*'
+To give players access to all the default commands, they need the permission 'house.player.*'
 
 ***
 # Admin Commands:
