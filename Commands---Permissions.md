@@ -17,9 +17,8 @@ To give players access to all these commands, they need the permission 'house.pl
 # Admin Commands:
 
 ***
-* /house reload
-* /house delete
-
+* [/house reload](https://github.com/Jet315/Houses/wiki/Commands---Permissions#reload)
+* [/house delete](https://github.com/Jet315/Houses/wiki/Commands---Permissions#delete)
 ***
 # Commands
 
