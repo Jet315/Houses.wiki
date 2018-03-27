@@ -2,15 +2,15 @@
 # Default Commands:
 
 ***
-* [/house find](https://github.com/Jet315/Houses/wiki/_new#find)
-* [/house lock](https://github.com/Jet315/Houses/wiki/_new#lock)
-* [/house purchase](https://github.com/Jet315/Houses/wiki/_new#purchase)
-* [/house rent](https://github.com/Jet315/Houses/wiki/_new#rent)
-* [/house tp](https://github.com/Jet315/Houses/wiki/_new#tp)
-* [/house world](https://github.com/Jet315/Houses/wiki/_new#world)
-* [/house trust](https://github.com/Jet315/Houses/wiki/_new#trust)
-* [/house untrust](https://github.com/Jet315/Houses/wiki/_new#untrust)
-* [/house upgrade](https://github.com/Jet315/Houses/wiki/_new#upgrade)<br /><br />
+* [/house find](https://github.com/Jet315/Houses/wiki/Commands---Permissions#find)
+* [/house lock](https://github.com/Jet315/Houses/wiki/Commands---Permissions#lock)
+* [/house purchase](https://github.com/Jet315/Houses/wiki/Commands---Permissions#purchase)
+* [/house rent](https://github.com/Jet315/Houses/wiki/Commands---Permissions#rent)
+* [/house tp](https://github.com/Jet315/Houses/wiki/Commands---Permissions#tp)
+* [/house world](https://github.com/Jet315/Houses/wiki/Commands---Permissions#world)
+* [/house trust](https://github.com/Jet315/Houses/wiki/Commands---Permissions#trust)
+* [/house untrust](https://github.com/Jet315/Houses/wiki/Commands---Permissions#untrust)
+* [/house upgrade](https://github.com/Jet315/Houses/wiki/Commands---Permissions#upgrade)<br /><br />
 To give players access to all these commands, they need the permission 'house.player.*'
 
 ***
