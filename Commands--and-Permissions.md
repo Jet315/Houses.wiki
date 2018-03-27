@@ -20,6 +20,7 @@ To give players access to all the default commands, they need the permission 'ho
 * [/house reload](https://github.com/Jet315/Houses/wiki/Commands---Permissions#reload)
 * [/house delete](https://github.com/Jet315/Houses/wiki/Commands---Permissions#delete)
 * The permission `house.admin.bypasscommands` is required to bypass blocked commands
+* The permission `house.admin.build` is required to build in houses
 ***
 # Commands
 
