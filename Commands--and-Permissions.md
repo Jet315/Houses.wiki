@@ -4,22 +4,22 @@
 ***
 * [/house find](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#find)
 * [/house lock](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#lock)
-* [/house purchase](https://github.com/Jet315/Houses/wiki/Commands--Permissions#purchase)
-* [/house rent](https://github.com/Jet315/Houses/wiki/Commands--Permissions#rent)
-* [/house tp](https://github.com/Jet315/Houses/wiki/Commands--Permissions#tp)
-* [/house world](https://github.com/Jet315/Houses/wiki/Commands--Permissions#world)
-* [/house trust](https://github.com/Jet315/Houses/wiki/Commands--Permissions#trust)
-* [/house untrust](https://github.com/Jet315/Houses/wiki/Commands--Permissions#untrust)
-* [/house upgrade](https://github.com/Jet315/Houses/wiki/Commands--Permissions#upgrade)
-* [/house abandon](https://github.com/Jet315/Houses/wiki/Commands--Permissions#Abandon)<br /><br />
+* [/house purchase](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#purchase)
+* [/house rent](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#rent)
+* [/house tp](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#tp)
+* [/house world](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#world)
+* [/house trust](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#trust)
+* [/house untrust](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#untrust)
+* [/house upgrade](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#upgrade)
+* [/house abandon](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#abandon)<br /><br />
 To give players access to all the default commands, they need the permission `house.player.*`, `plots.auto` and `plots.plot.1`
 
 ***
 # Admin Commands:
 
 ***
-* [/house reload](https://github.com/Jet315/Houses/wiki/Commands--Permissions#reload)
-* [/house delete](https://github.com/Jet315/Houses/wiki/Commands--Permissions#delete)
+* [/house reload](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#reload)
+* [/house delete](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#reload)
 * The permission `house.admin.bypasscommands` is required to bypass blocked commands
 * The permission `house.admin.build` is required to build in houses
 * The permission `house.admin.bypassentry` is required to bypass locked houses
