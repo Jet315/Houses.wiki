@@ -2,7 +2,7 @@
 # Default Commands:
 
 ***
-* [/house find](https://github.com/Jet315/Houses/wiki/Commands---Permissions#find)
+* [house find](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#find)
 * [/house lock](https://github.com/Jet315/Houses/wiki/Commands---Permissions#lock)
 * [/house purchase](https://github.com/Jet315/Houses/wiki/Commands---Permissions#purchase)
 * [/house rent](https://github.com/Jet315/Houses/wiki/Commands---Permissions#rent)
