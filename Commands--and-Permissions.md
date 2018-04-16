@@ -12,7 +12,7 @@
 * [/house untrust](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#untrust)
 * [/house upgrade](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#upgrade)
 * [/house abandon](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#abandon)<br /><br />
-To give players access to all the default commands, they need the permission `house.player.*`, `plots.auto` and `plots.plot.1`
+To give players access to the default commands, they need the permission `house.player.<permission>`, `plots.auto` and `plots.plot.1`
 
 ***
 # Admin Commands:
