@@ -11,8 +11,9 @@
 * [/house trust](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#trust)
 * [/house untrust](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#untrust)
 * [/house upgrade](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#upgrade)
-* [/house abandon](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#abandon)<br /><br />
-To give players access to the default commands, they need the permission `house.player.<permission>`, `plots.auto` and `plots.plot.1`
+* [/house abandon](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#abandon)
+* [/house locate](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#locate)<br /><br />
+To give players access to the default commands, they need the permission `house.player.<permission>`
 
 ***
 # Admin Commands:
@@ -77,6 +78,11 @@ To give players access to the default commands, they need the permission `house.
 **Description:** <br /> `Abandon your own house`<br /> <br /> 
 **Usage:** <br /> `/house abandon`<br /> <br /> 
 **Permission:** <br /> `house.player.abandon`<br /> <br /> 
+***
+### Locate<br />
+**Description:** <br /> `Used to locate a house`<br /> <br /> 
+**Usage:** <br /> `/house locate`<br /> <br /> 
+**Permission:** <br /> `house.player.locate`<br /> <br /> 
 ***
 ### Reload<br />
 **Description:** <br /> `*Admin Command* Reloads the configuration file`<br /> <br /> 
