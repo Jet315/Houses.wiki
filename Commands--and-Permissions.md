@@ -42,7 +42,7 @@ To give players access to the default commands, they need the permission `house.
 ### Purchase<br />
 **Description:** <br /> `Purchases a player a house`<br /> <br /> 
 **Usage:** <br /> `/house purchase`<br /> <br /> 
-**Permission:** <br /> `house.player.purchase` and `plots.auto` <br /> <br /> 
+**Permission:** <br /> `house.player.purchase` <br /> <br /> 
 ***
 ### Rent<br />
 **Description:** <br /> `Opens the Rent GUI`<br /> <br /> 
