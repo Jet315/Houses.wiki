@@ -94,6 +94,7 @@ To give players access to the default commands, they need the permission `house.
 **Description:** <br /> `*Admin Command* Deletes a specified house`<br /> <br /> 
 **Usage:** <br /> `/house delete <player>`<br /> <br /> 
 **Permission:** <br /> `house.admin.delete`<br /> <br /> 
+***
 ### Addrent<br />
 **Description:** <br /> `*Admin Command* Adds rent (in days) to a specified house`<br /> <br /> 
 **Usage:** <br /> `/house addrent <player> <days>`<br /> <br /> 
