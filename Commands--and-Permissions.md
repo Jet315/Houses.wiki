@@ -22,6 +22,7 @@ To give players access to the default commands, they need the permission `house.
 * [/house reload](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#reload)
 * [/house delete](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#reload)
 * [/house addrent](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#addrent)
+* [/house purge](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#purge)
 * The permission `house.admin.bypasscommands` is required to bypass blocked commands
 * The permission `house.admin.build` is required to build in houses
 * The permission `house.admin.bypassentry` is required to bypass locked houses
@@ -99,3 +100,7 @@ To give players access to the default commands, they need the permission `house.
 **Description:** <br /> `*Admin Command* Adds rent (in days) to a specified house`<br /> <br /> 
 **Usage:** <br /> `/house addrent <player> <days>`<br /> <br /> 
 **Permission:** <br /> `house.admin.addrent`<br /> <br /> 
+### Purge<br />
+**Description:** <br /> `*Admin Command* Purges houses that have expired and have not been deleted`<br /> <br /> 
+**Usage:** <br /> `/house purge`<br /> <br /> 
+**Permission:** <br /> `house.admin.puirge`<br /> <br /> 
