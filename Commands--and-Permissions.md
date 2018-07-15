@@ -100,6 +100,7 @@ To give players access to the default commands, they need the permission `house.
 **Description:** <br /> `*Admin Command* Adds rent (in days) to a specified house`<br /> <br /> 
 **Usage:** <br /> `/house addrent <player> <days>`<br /> <br /> 
 **Permission:** <br /> `house.admin.addrent`<br /> <br /> 
+***
 ### Purge<br />
 **Description:** <br /> `*Admin Command* Purges houses that have expired and have not been deleted`<br /> <br /> 
 **Usage:** <br /> `/house purge`<br /> <br /> 
