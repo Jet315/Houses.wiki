@@ -13,7 +13,7 @@
 * [/house upgrade](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#upgrade)
 * [/house abandon](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#abandon)
 * [/house locate](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#locate)<br /><br />
-To give players access to the default commands, they need the permission `house.player.<permission>`
+To give players access to the default commands, they need the permission `house.player.<permission>` or `house.player.*` for all default permissions
 
 ***
 # Admin Commands:
