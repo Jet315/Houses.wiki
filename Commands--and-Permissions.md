@@ -12,6 +12,7 @@
 * [/house untrust](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#untrust)
 * [/house upgrade](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#upgrade)
 * [/house abandon](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#abandon)
+* [/house claim](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#claim)
 * [/house locate](https://github.com/Jet315/Houses/wiki/Commands--and-Permissions#locate)<br /><br />
 To give players access to the default commands, they need the permission `house.player.<permission>` or `house.player.*` for all default permissions
 
@@ -80,6 +81,11 @@ To give players access to the default commands, they need the permission `house.
 **Description:** <br /> `Abandon your own house`<br /> <br /> 
 **Usage:** <br /> `/house abandon`<br /> <br /> 
 **Permission:** <br /> `house.player.abandon`<br /> <br /> 
+***
+### Claim<br />
+**Description:** <br /> `Claim the plot the user is standing in`<br /> <br /> 
+**Usage:** <br /> `/house claim`<br /> <br /> 
+**Permission:** <br /> `house.player.claim`<br /> <br /> 
 ***
 ### Locate<br />
 **Description:** <br /> `Used to locate a house`<br /> <br /> 
